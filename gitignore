@@ -1,0 +1,18 @@
+# Credentials and secrets
+.env
+.env.*
+credentials
+credentials.json
+*.pem
+*.key
+.aws/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
